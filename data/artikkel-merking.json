@@ -1,109 +1,34 @@
 {
-  "generert": "2026-11-16T14:18:25.196Z",
+  "generert": "2026-11-23T16:12:45.531Z",
   "kjelde": "NDLA search-api (grep-codes), filtrert på utgåtte/erstatta kompetansemål (KM), kjerneelement (KE) og kompetansemålsett (KV)",
   "merking": [
     {
-      "artikkelId": "37446",
-      "tittel": "About English (SF)",
-      "url": "https://ndla.no/e/engelsk-sf/about-english-sf/41655add19",
+      "artikkelId": "13855",
+      "tittel": "Lys: partikler eller bølger?",
+      "url": "https://ndla.no/r/naturfag-sf/lys-partikler-eller-bolger/89bc4a3a7d",
       "koder": [
         {
-          "kode": "KE1",
+          "kode": "KM818",
+          "type": "kompetansemaal_lk20"
+        },
+        {
+          "kode": "KM757",
+          "type": "kompetansemaal_lk20"
+        },
+        {
+          "kode": "KM734",
+          "type": "kompetansemaal_lk20"
+        },
+        {
+          "kode": "KE67",
           "type": "kjerneelement_lk20"
         },
         {
-          "kode": "KE2",
+          "kode": "KE68",
           "type": "kjerneelement_lk20"
         },
         {
-          "kode": "KE3",
-          "type": "kjerneelement_lk20"
-        }
-      ]
-    },
-    {
-      "artikkelId": "37445",
-      "tittel": "About English (YF)",
-      "url": "https://ndla.no/e/engelsk-yf/about-english-yf/1a93058fb9",
-      "koder": [
-        {
-          "kode": "KE1",
-          "type": "kjerneelement_lk20"
-        },
-        {
-          "kode": "KE2",
-          "type": "kjerneelement_lk20"
-        },
-        {
-          "kode": "KE3",
-          "type": "kjerneelement_lk20"
-        }
-      ]
-    },
-    {
-      "artikkelId": "31048",
-      "tittel": "About English 1",
-      "url": "https://ndla.no/e/engelsk-1/about-english-1/f7a93083a4",
-      "koder": [
-        {
-          "kode": "KE1",
-          "type": "kjerneelement_lk20"
-        },
-        {
-          "kode": "KE2",
-          "type": "kjerneelement_lk20"
-        },
-        {
-          "kode": "KE3",
-          "type": "kjerneelement_lk20"
-        }
-      ]
-    },
-    {
-      "artikkelId": "32248",
-      "tittel": "English 1",
-      "url": "https://ndla.no/r/engelsk-1/english-1/dc86846139",
-      "koder": [
-        {
-          "kode": "KE1",
-          "type": "kjerneelement_lk20"
-        },
-        {
-          "kode": "KE2",
-          "type": "kjerneelement_lk20"
-        },
-        {
-          "kode": "KE3",
-          "type": "kjerneelement_lk20"
-        }
-      ]
-    },
-    {
-      "artikkelId": "40238",
-      "tittel": "How to succeed with English",
-      "url": "https://ndla.no/e/engelsk-sf/how-to-succeed-with-english/461f2ea8d1",
-      "koder": [
-        {
-          "kode": "KE1",
-          "type": "kjerneelement_lk20"
-        },
-        {
-          "kode": "KE2",
-          "type": "kjerneelement_lk20"
-        },
-        {
-          "kode": "KE3",
-          "type": "kjerneelement_lk20"
-        }
-      ]
-    },
-    {
-      "artikkelId": "40242",
-      "tittel": "Oral exam",
-      "url": "https://ndla.no/e/engelsk-sf/oral-exam/b019334dcd",
-      "koder": [
-        {
-          "kode": "KE1",
+          "kode": "KE69",
           "type": "kjerneelement_lk20"
         }
       ]
