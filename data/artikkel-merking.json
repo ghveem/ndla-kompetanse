@@ -1,38 +1,7 @@
 {
-  "generert": "2026-11-30T13:04:07.637Z",
+  "generert": "2026-11-30T17:01:07.807Z",
   "kjelde": "NDLA search-api (grep-codes), filtrert på utgåtte/erstatta kompetansemål (KM), kjerneelement (KE) og kompetansemålsett (KV)",
   "merking": [
-    {
-      "artikkelId": "13855",
-      "tittel": "Lys: partikler eller bølger?",
-      "url": "https://ndla.no/r/naturfag-sf/lys-partikler-eller-bolger/89bc4a3a7d",
-      "koder": [
-        {
-          "kode": "KM818",
-          "type": "kompetansemaal_lk20"
-        },
-        {
-          "kode": "KM757",
-          "type": "kompetansemaal_lk20"
-        },
-        {
-          "kode": "KM734",
-          "type": "kompetansemaal_lk20"
-        },
-        {
-          "kode": "KE69",
-          "type": "kjerneelement_lk20"
-        },
-        {
-          "kode": "KE68",
-          "type": "kjerneelement_lk20"
-        },
-        {
-          "kode": "KE67",
-          "type": "kjerneelement_lk20"
-        }
-      ]
-    },
     {
       "artikkelId": "6267",
       "tittel": "Sideleie",
