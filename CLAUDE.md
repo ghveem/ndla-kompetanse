@@ -38,6 +38,13 @@ Statisk nettside på GitHub Pages som viser status på kompetansemål (KM), komp
 
 - Bruk git med små, tydelege commits, og aldri push direkte til `main`. Bruk eiga grein og PR
 - Trygg .gitignore, ingen hemmelegheiter eller tokens i repoet
+- Sikkerheit: sjå gjennom `git diff --cached` etter nøklar, tokens og passord før kvar commit. Ikkje lim hemmelegheiter inn i commit-meldingar, PR-ar eller issues
+- `SLACK_WEBHOOK_URL` skal berre liggje som GitHub-secret. Ikkje skriv han ut i logg, data eller dokumentasjon (berre `...` som plassholdar). Repoet er offentleg, og `.gitignore` dekkjer `.env*`, `*.pem` og `*.key`
+- Data frå Udir og search-api (titlar, kodar, URL-ar) blir sett inn i `index.html` med `innerHTML`. All slik data skal gjennom `esc()` (òg i `href` og `data-*`). Bruk aldri `eval` eller `document.write`
+- Eksterne lenker skal ha `target="_blank"` saman med `rel="noopener"`
+- `update-grep-data.yml` har `contents: write` (botten committar data rett til `main`, det er det einaste unntaket frå grein-og-PR-regelen), `pages: write` og `id-token: write`. Actions er pinna med tag (`@v3` til `@v5`), ikkje commit-SHA. Ikkje bruk `pull_request_target`. Hald `permissions` minimale
+- Repoet er offentleg. Secret scanning og push protection er av i GitHub, G bør skru dei på (Settings, Code security)
+- Prosjektet har ingen avhengigheiter og ingen `package-lock.json`, så `npm audit` gjeld ikkje. Dependabot security updates er på i GitHub
 - Oppdater README.md når noko endrar seg
 - Bruk /ndla-brand for UI
 - Skriv nynorsk, utan tankestrek, bruk «me» og «K.I.»
