@@ -1,14 +1,14 @@
 {
-  "generert": "2026-11-30T17:01:07.807Z",
+  "generert": "2026-12-07T16:56:17.478Z",
   "kjelde": "NDLA search-api (grep-codes), filtrert på utgåtte/erstatta kompetansemål (KM), kjerneelement (KE) og kompetansemålsett (KV)",
   "merking": [
     {
-      "artikkelId": "6267",
-      "tittel": "Sideleie",
-      "url": "https://ndla.no/r/helsefremmende-arbeid-hs-hsf-vg1/sideleie/625d52a5ed",
+      "artikkelId": "42801",
+      "tittel": "Seallavuoigŋan – e-logaldallan",
+      "url": "https://ndla.no/r/luonddufaga-sf-sami-plana-so-jo1/seallavuoigŋan---e-logaldallan/c5200596d8",
       "koder": [
         {
-          "kode": "KM2045",
+          "kode": "KM571",
           "type": "kompetansemaal_lk20"
         }
       ]
