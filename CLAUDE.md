@@ -30,6 +30,7 @@ Statisk nettside på GitHub Pages som viser status på kompetansemål (KM), komp
 - Grep-URL-ar: `https://data.udir.no/kl06/v201906/{type-plural}` og `.../{kode}`. Versjonen kan overstyrast med miljøvariabelen `GREP_VERSJON`
 - Eit feila detaljoppslag for ein ny kode får den gamle koden til å miste `erstattesAv`, og kompetansemål mistar koplinga til kompetansemålsettet. Difor prøver `fetchJson` opptil 6 gonger ved nettverksfeil og 5xx/429 (lengre venting ved 429), og feilar eitt detaljoppslag likevel, avbryt skriptet utan å skrive data. Ei erstatning som forsvinn blir berre logga som åtvaring
 - Udir strupar ved for mange førespurnader. `GREP_CONCURRENCY` er 2 som standard, ikkje auk han utan grunn. Artikkel-skriptet mot search-api brukar `ARTIKKEL_CONCURRENCY` (standard 8)
+- `index.html` har innebygde reservedata (`FALLBACK_SNAPSHOT`, `FALLBACK_CHANGELOG`, `FALLBACK_ARTIKLAR`, `FALLBACK_ERSTATNINGER`) som blir viste viss ei `data/*.json`-fil ikkje kan lastast. Dei er eksempel, ikkje ekte data, og bør ikkje forvekslast med `data/`
 - `location.hash` er reservert til fane-routing i `index.html`. Bruk `scrollIntoView` og ikkje ankerlenker inne i appen
 - Dei automatiske data-commitane gjer at historikken er full av støy. Bruk `git log --invert-grep --grep=automatisk`
 - Pull før du pushar, sidan workflowen committar til `main`
@@ -42,8 +43,9 @@ Statisk nettside på GitHub Pages som viser status på kompetansemål (KM), komp
 - `SLACK_WEBHOOK_URL` skal berre liggje som GitHub-secret. Ikkje skriv han ut i logg, data eller dokumentasjon (berre `...` som plassholdar). Repoet er offentleg, og `.gitignore` dekkjer `.env*`, `*.pem` og `*.key`
 - Data frå Udir og search-api (titlar, kodar, URL-ar) blir sett inn i `index.html` med `innerHTML`. All slik data skal gjennom `esc()` (òg i `href` og `data-*`). Bruk aldri `eval` eller `document.write`
 - Eksterne lenker skal ha `target="_blank"` saman med `rel="noopener"`
-- `update-grep-data.yml` har `contents: write` (botten committar data rett til `main`, det er det einaste unntaket frå grein-og-PR-regelen), `pages: write` og `id-token: write`. Actions er pinna med tag (`@v3` til `@v5`), ikkje commit-SHA. Ikkje bruk `pull_request_target`. Hald `permissions` minimale
-- Repoet er offentleg. Secret scanning og push protection er av i GitHub, G bør skru dei på (Settings, Code security)
+- `update-grep-data.yml` har `contents: write` (botten committar data rett til `main`, det er det einaste unntaket frå grein-og-PR-regelen), `pages: write` og `id-token: write`. Actions er pinna med tag (`@v3` til `@v5`), ikkje commit-SHA. Ikkje bruk `pull_request_target`. Hald `permissions` minimale (standardrettar for workflows i repoet er `read`, og `main` har ikkje grein-vern, sjekka 2026-12-07)
+- Repoet er offentleg. Secret scanning og push protection er av i GitHub (sjekka 2026-12-07). Eigaren bør skru dei på (Settings, Code security). Ikkje endre GitHub-innstillingar frå Claude
+- Pages-kjelda er «GitHub Actions» (`build_type: workflow`), så deploy går berre via `update-grep-data.yml`
 - Prosjektet har ingen avhengigheiter og ingen `package-lock.json`, så `npm audit` gjeld ikkje. Dependabot security updates er på i GitHub
 - Oppdater README.md når noko endrar seg
 - Bruk /ndla-brand for UI
