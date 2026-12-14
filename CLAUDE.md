@@ -42,9 +42,9 @@ Statisk nettside på GitHub Pages som viser status på kompetansemål (KM), komp
 - Sikkerheit: sjå gjennom `git diff --cached` etter nøklar, tokens og passord før kvar commit. Ikkje lim hemmelegheiter inn i commit-meldingar, PR-ar eller issues
 - `SLACK_WEBHOOK_URL` skal berre liggje som GitHub-secret. Ikkje skriv han ut i logg, data eller dokumentasjon (berre `...` som plassholdar). Repoet er offentleg, og `.gitignore` dekkjer `.env*`, `*.pem` og `*.key`
 - Data frå Udir og search-api (titlar, kodar, URL-ar) blir sett inn i `index.html` med `innerHTML`. All slik data skal gjennom `esc()` (òg i `href` og `data-*`). Bruk aldri `eval` eller `document.write`
-- Eksterne lenker skal ha `target="_blank"` saman med `rel="noopener"`
-- `update-grep-data.yml` har `contents: write` (botten committar data rett til `main`, det er det einaste unntaket frå grein-og-PR-regelen), `pages: write` og `id-token: write`. Actions er pinna med tag (`@v3` til `@v5`), ikkje commit-SHA. Ikkje bruk `pull_request_target`. Hald `permissions` minimale (standardrettar for workflows i repoet er `read`, og `main` har ikkje grein-vern, sjekka 2026-12-07)
-- Repoet er offentleg. Secret scanning og push protection er av i GitHub (sjekka 2026-12-07). Eigaren bør skru dei på (Settings, Code security). Ikkje endre GitHub-innstillingar frå Claude
+- Eksterne lenker skal ha `target="_blank"` saman med `rel="noopener"`. Dei dynamiske lenkene frå data går gjennom `esc()`, men verdien blir ikkje sjekka for skjema. Ikkje bygg `href` av data frå Udir eller search-api utan at han startar med `https://`
+- `update-grep-data.yml` har `contents: write` (botten committar data rett til `main`, det er det einaste unntaket frå grein-og-PR-regelen), `pages: write` og `id-token: write`. Actions er pinna med tag (`@v3` til `@v5`), ikkje commit-SHA. Ikkje bruk `pull_request_target`. Hald `permissions` minimale (standardrettar for workflows i repoet er `read`, og `main` har ikkje grein-vern, sjekka 2026-12-14)
+- Repoet er offentleg. Secret scanning og push protection er av i GitHub (sjekka 2026-12-14). Eigaren bør skru dei på (Settings, Code security). Ikkje endre GitHub-innstillingar frå Claude
 - Pages-kjelda er «GitHub Actions» (`build_type: workflow`), så deploy går berre via `update-grep-data.yml`
 - Prosjektet har ingen avhengigheiter og ingen `package-lock.json`, så `npm audit` gjeld ikkje. Dependabot security updates er på i GitHub
 - Oppdater README.md når noko endrar seg
