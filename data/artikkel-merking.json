@@ -1,7 +1,18 @@
 {
-  "generert": "2026-12-14T22:27:25.888Z",
+  "generert": "2026-12-21T13:23:30.156Z",
   "kjelde": "NDLA search-api (grep-codes), filtrert på utgåtte/erstatta kompetansemål (KM), kjerneelement (KE) og kompetansemålsett (KV)",
   "merking": [
+    {
+      "artikkelId": "27269",
+      "tittel": "Fortelleteknikker og virkemidler i medieuttrykk",
+      "url": "https://ndla.no/r/medieuttrykk-2/fortelleteknikker-og-virkemidler-i-medieuttrykk/a489e5ec72",
+      "koder": [
+        {
+          "kode": "KM5535",
+          "type": "kompetansemaal_lk20"
+        }
+      ]
+    },
     {
       "artikkelId": "42801",
       "tittel": "Seallavuoigŋan – e-logaldallan",
